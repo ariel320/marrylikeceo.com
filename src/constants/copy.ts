@@ -362,11 +362,11 @@ export const COPY = {
     meta: {
       title: "From Heartbreak to Finding the One — A Special Live Event | Marry Like a CEO",
       description:
-        "A special live event for women with Ariel Yankelewitz. Leave the disappointments of the past behind, fall in love with life again, and find a man who wants the same extraordinary relationship you do.",
+        "A special free live event for single women with Ariel Yankelewitz. Leave the disappointments of the past behind, fall in love with life again, and find a man who wants the same extraordinary relationship you do.",
     },
     hero: {
-      eyebrow: "A Special Live Event for Women",
-      eyebrowShort: "A Special Live Event for Women",
+      eyebrow: "A Special Free Live Event for Single Women",
+      eyebrowParts: ["A Special", "Free", "Live Event for Single Women"],
       headline: "From Heartbreak",
       headlineAccent: "to Finding the One",
       headlineTitle: "From Heartbreak to Finding the One",
