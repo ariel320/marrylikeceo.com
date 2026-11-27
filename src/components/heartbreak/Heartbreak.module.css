@@ -295,7 +295,7 @@
   display: flex;
   align-items: center;
   gap: 0.875rem;
-  margin: 1.75rem 0 0;
+  margin: 0;
   font-family: var(--hb-sans);
   font-size: clamp(1rem, 1.6vw, 1.375rem);
   font-weight: 500;
@@ -306,7 +306,7 @@
 }
 
 .heroTitle {
-  margin: 0;
+  margin: 1.25rem 0 0;
   font-family: var(--hb-serif);
   font-weight: 300;
   font-size: clamp(3.25rem, 8.4vw, 8.75rem);

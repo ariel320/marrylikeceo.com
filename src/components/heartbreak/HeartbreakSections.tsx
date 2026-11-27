@@ -26,10 +26,6 @@ export const HeartbreakHero = () => (
 
     <div className={styles.heroInner}>
       <Reveal className={styles.heroCopy}>
-        <h1 className={styles.heroTitle}>
-          <span>{C.hero.headline}</span>
-          <em>{C.hero.headlineAccent}</em>
-        </h1>
         <p className={styles.heroEyebrow}>
           <span className={styles.liveDot} aria-hidden="true" />
           <span>
@@ -37,6 +33,10 @@ export const HeartbreakHero = () => (
             {C.hero.eyebrowParts[2]}
           </span>
         </p>
+        <h1 className={styles.heroTitle}>
+          <span>{C.hero.headline}</span>
+          <em>{C.hero.headlineAccent}</em>
+        </h1>
         <HeartbreakWhen live={false} />
         <p className={styles.heroSub}>{C.hero.subhead}</p>
         <HeartbreakCta>{C.hero.cta}</HeartbreakCta>
