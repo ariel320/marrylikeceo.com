@@ -62,7 +62,7 @@ export const EVENTS: readonly EventItem[] = [
     detailsHref: "/free-live-event",
     image: {
       // Site-made poster. Overwrite this file (same name) with Ariel's official poster if she has one.
-      src: "/images/events/from-heartbreak-poster.png",
+      src: "/images/events/from-heartbreak-poster.jpg",
       alt: "Marry Like a CEO — From Heartbreak to Finding the One, a special live event for women with Ariel Yankelewitz, December 6 at 12:00 PM EST",
     },
     hostAvatar: {

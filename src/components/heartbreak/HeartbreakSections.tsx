@@ -34,8 +34,8 @@ export const HeartbreakHero = () => (
           <span>{C.hero.headline}</span>
           <em>{C.hero.headlineAccent}</em>
         </h1>
-        <p className={styles.heroSub}>{C.hero.subhead}</p>
         <HeartbreakWhen />
+        <p className={styles.heroSub}>{C.hero.subhead}</p>
         <HeartbreakCta>{C.hero.cta}</HeartbreakCta>
       </Reveal>
     </div>

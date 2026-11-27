@@ -372,6 +372,7 @@ export const COPY = {
       headlineTitle: "From Heartbreak to Finding the One",
       subhead:
         "How to leave the disappointments of the past behind, fall in love with life again, and find a man who wants the same extraordinary relationship you do.",
+      liveLabel: "Live Event",
       dateTba: "Date announced soon",
       cta: "Reserve My Place",
       imageAlt: "Ariel Yankelewitz",
