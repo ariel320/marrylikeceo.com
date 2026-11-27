@@ -293,9 +293,10 @@
   margin: 1.25rem 0 0;
   font-family: var(--hb-serif);
   font-weight: 300;
-  font-size: clamp(2.75rem, 5.4vw, 5rem);
-  line-height: 1.02;
-  letter-spacing: -0.01em;
+  font-size: clamp(3.25rem, 8.4vw, 8.75rem);
+  line-height: 0.96;
+  letter-spacing: -0.015em;
+  text-shadow: 0 2px 30px rgba(19, 21, 31, 0.55);
 }
 
 .heroTitle span,
@@ -304,6 +305,7 @@
 }
 
 .heroTitle em {
+  margin-top: 0.04em;
   font-style: italic;
   color: var(--hb-gold-hi);
 }
@@ -362,6 +364,12 @@
 
   .heroCopy {
     max-width: min(38rem, 46vw);
+  }
+
+  /* the title is allowed to run past the copy column, over the dark edge of the photo */
+  .heroTitle {
+    width: max-content;
+    max-width: 62vw;
   }
 }
 
