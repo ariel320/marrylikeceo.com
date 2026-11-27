@@ -3,7 +3,7 @@
  *  OCT 27 EXPERIENCE — SINGLE SOURCE OF TRUTH
  * ─────────────────────────────────────────────────────────────
  *
- *  The /free-live-event landing page (hero, invitation card, countdown) all read from here. Change the event
+ *  The (retired) Oct 27 landing page — /free-live-event now shows "From Heartbreak to Finding the One" (see heartbreak-event.ts). It (hero, invitation card, countdown) all read from here. Change the event
  *  date/time/links only in this file.
  */
 

@@ -16,7 +16,7 @@ const fadeUp = (delay: number) => ({
 });
 
 /** "What you'll learn" — the five session takeaways as numbered editorial rows.
- *  Styles live in app/free-live-event/sections.css (o27l- prefix). */
+ *  Styles live in components/oct27/oct27-sections.css (o27l- prefix). */
 export const Oct27Learn = () => {
   const { learn } = COPY.oct27;
 

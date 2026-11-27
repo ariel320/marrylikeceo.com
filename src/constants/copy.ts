@@ -358,6 +358,104 @@ export const COPY = {
       hashtag: "#IChooseHim",
     },
   },
+  heartbreak: {
+    meta: {
+      title: "From Heartbreak to Finding the One — A Special Live Event | Marry Like a CEO",
+      description:
+        "A special live event for women with Ariel Yankelewitz. Leave the disappointments of the past behind, fall in love with life again, and find a man who wants the same extraordinary relationship you do.",
+    },
+    hero: {
+      eyebrow: "A Special Live Event for Women",
+      eyebrowShort: "A Special Live Event for Women",
+      headline: "From Heartbreak",
+      headlineAccent: "to Finding the One",
+      headlineTitle: "From Heartbreak to Finding the One",
+      subhead:
+        "How to leave the disappointments of the past behind, fall in love with life again, and find a man who wants the same extraordinary relationship you do.",
+      dateTba: "Date announced soon",
+      cta: "Reserve My Place",
+      imageAlt: "Ariel Yankelewitz",
+    },
+    letter: {
+      opening:
+        "Have you ever wondered why something that should be so beautiful, so natural, and so exciting has become so complicated?",
+      word: "LOVE.",
+      perhaps: [
+        "Perhaps you’ve given your heart to someone who didn’t know how to treasure it.",
+        "Perhaps you’ve spent years with the wrong man, hoping things would change.",
+        "Perhaps you’re tired of first dates that lead nowhere, men who disappear, and relationships that never become what you dreamed they would be.",
+      ],
+      orPerhaps:
+        "Or perhaps you have a wonderful life. You’re intelligent, independent, successful, and surrounded by people who love you.",
+      missing: "Yet something is missing.",
+      someone: [
+        "Someone to wake up next to.",
+        "Someone to share your adventures with.",
+        "Someone to laugh with, travel with, make love to, and grow old with.",
+        "Someone who looks at you and knows that you’re the woman he wants to build his life with.",
+      ],
+      quiet: "And sometimes, in the quiet moments, you wonder…",
+      question: "When will it be my turn?",
+    },
+    imagine: {
+      headline: "What if your greatest love story is",
+      headlineAccent: "still ahead of you?",
+      items: [
+        "Imagine feeling excited about dating again.",
+        "Imagine meeting a man without the fear of getting hurt, without constantly questioning yourself, and without wondering whether you’re good enough.",
+        "Imagine feeling beautiful, desirable, confident, and fully alive.",
+        "Imagine having the courage to walk away from the wrong man and the confidence to recognize the right one.",
+        "Imagine falling in love with a man who is just as excited about building a future with you as you are with him.",
+      ],
+      imageAlt: "Ariel Yankelewitz with her husband and their two dogs",
+      caption: "Ariel, with her husband",
+    },
+    invite: {
+      eyebrow: "The Invitation",
+      headline: "I want to invite you on",
+      headlineAccent: "a new adventure.",
+      intro:
+        "In this special live event, I’ll introduce you to a completely different approach to dating and finding love.",
+      listLead: "Together, we will explore how to:",
+      items: [
+        "Break free from the relationship patterns that keep disappointing you.",
+        "Open your heart to love again without losing yourself.",
+        "Rediscover your feminine power, sensuality, and confidence.",
+        "Meet men with excitement rather than anxiety.",
+        "Recognize the difference between a wonderful romance and a wonderful life partner.",
+        "Move from dating to developing a meaningful, loving, committed relationship.",
+      ],
+      cta: "Reserve My Place",
+    },
+    choose: {
+      lead: "But most importantly, I want you to rediscover something you may have forgotten along the way.",
+      statement: "You have the power to",
+      statementAccent: "choose.",
+      notAbout: [
+        "This is not about chasing a man.",
+        "This is not about convincing someone to love you.",
+      ],
+      isAbout:
+        "This is about becoming the courageous, passionate, powerful woman who is ready to create her next great love story.",
+      closing: [
+        "Your past does not have to determine your romantic future.",
+        "Your story isn’t over.",
+      ],
+      chapter: "Perhaps the most beautiful chapter hasn’t been written yet.",
+    },
+    final: {
+      invite: "Come join me.",
+      brand: "Marry Like a CEO",
+      title: "From Heartbreak to Finding the One",
+      cta: "Yes, I’m Ready for Love — Reserve My Place",
+      ctaShort: "Yes, I’m Ready for Love",
+      signature: "Ariel Yankelewitz",
+      signatureRole: "Founder, Marry Like a CEO",
+    },
+    bar: {
+      label: "Special live event",
+    },
+  },
   sept27: {
     meta: {
       title: "The September 27th Experience (Past Event) — Marry Like a CEO",

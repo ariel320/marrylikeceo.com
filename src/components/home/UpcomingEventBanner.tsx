@@ -11,6 +11,15 @@ import { COPY } from "@/constants/copy";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
+/** "2026-12-06" -> "Sun, Dec 6". Parsed at UTC noon so it never shifts a day. */
+const formatBannerDate = (dateISO: string): string =>
+  new Date(`${dateISO}T12:00:00Z`).toLocaleDateString("en-US", {
+    weekday: "short",
+    month: "short",
+    day: "numeric",
+    timeZone: "UTC",
+  });
+
 /**
  * Floating "upcoming Experience" banner, shown on the homepage only.
  *
@@ -81,11 +90,11 @@ export const UpcomingEventBanner = () => {
               <p className="font-[family-name:var(--font-dm-sans)] text-[10px] font-semibold uppercase tracking-[0.2em] text-[var(--gold)]">
                 {COPY.homeEventBanner.eyebrow}
               </p>
-              <p className="mt-1 truncate font-[family-name:var(--font-cormorant-garamond)] text-[17px] font-semibold leading-tight text-[var(--text-light)]">
+              <p className="mt-1 line-clamp-2 font-[family-name:var(--font-cormorant-garamond)] text-[17px] font-semibold leading-tight text-[var(--text-light)]">
                 {event.title}
               </p>
               <p className="mt-0.5 truncate font-[family-name:var(--font-dm-sans)] text-xs text-[var(--text-secondary)]">
-                {event.time} &middot; {event.location}
+                {formatBannerDate(event.dateISO)} &middot; {event.time} &middot; {event.location}
               </p>
 
               {event.detailsHref ? (

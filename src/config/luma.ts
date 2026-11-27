@@ -33,7 +33,7 @@
 
 export const LUMA = {
   /** Paste Luma's own iframe `src` here — takes precedence over everything below. */
-  embedUrlOverride: "https://luma.com/embed/event/evt-g73J8A5cXAEXobj/simple",
+  embedUrlOverride: "https://luma.com/embed/event/evt-DnYWngArB8hzefG/simple",
 
   /** Calendar ID from Luma → Settings → Embed. Starts with `cal-`. */
   calendarId: "cal-YKBmx3PQLg2lBFr",
@@ -42,7 +42,7 @@ export const LUMA = {
   embedHost: "https://lu.ma",
 
   /** Public calendar page — used as the accessibility fallback link. */
-  calendarUrl: "https://luma.com/zaqwa2gr",
+  calendarUrl: "https://luma.com/11a3jvhp",
 
   /** Embed frame height per breakpoint (any CSS length). */
   height: {

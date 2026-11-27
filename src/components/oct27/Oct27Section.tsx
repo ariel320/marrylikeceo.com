@@ -15,7 +15,7 @@ interface Oct27SectionProps {
   /** Max content width in pixels. Defaults to 1152px (~max-w-6xl). */
   readonly maxWidth?: number;
   readonly padding?: Oct27SectionPadding;
-  /** Colour tone: "navy", "light" (ivory) or "white". Tokens live in app/free-live-event/tones.css. */
+  /** Colour tone: "navy", "light" (ivory) or "white". Tokens live in components/oct27/oct27-tones.css (import it in any page that uses these sections). */
   readonly tone?: "navy" | "light" | "white";
   readonly children?: React.ReactNode;
 }

@@ -51,19 +51,19 @@ export interface EventItem {
 
 export const EVENTS: readonly EventItem[] = [
   {
-    id: "how-to-date-like-a-pro",
-    dateISO: "2026-10-27",
-    time: "7:00 PM",
-    title: "Stop Dating the Wrong Men. Start Choosing the Right One. (Even if You\u2019ve Lost Faith in Dating) (Free Live Event)",
+    id: "from-heartbreak-to-finding-the-one",
+    dateISO: "2026-12-06",
+    time: "12:00 PM ET",
+    title: "From Heartbreak to Finding the One — A Special Live Event for Women",
     host: "Ariel Yankelewitz",
     location: "Zoom",
     mode: "Online",
-    lumaUrl: "https://luma.com/zaqwa2gr",
+    lumaUrl: "https://luma.com/11a3jvhp",
     detailsHref: "/free-live-event",
     image: {
-      // Placeholder: the previous poster. Overwrite this file with the new poster (same name) to update.
-      src: "/images/events/how-to-date-like-a-pro-poster.png",
-      alt: "Marry Like a CEO — Stop Dating the Wrong Men. Start Choosing the Right One., a free live event with Ariel Yankelewitz",
+      // Site-made poster. Overwrite this file (same name) with Ariel's official poster if she has one.
+      src: "/images/events/from-heartbreak-poster.png",
+      alt: "Marry Like a CEO — From Heartbreak to Finding the One, a special live event for women with Ariel Yankelewitz, December 6 at 12:00 PM EST",
     },
     hostAvatar: {
       src: "/images/events/ariel-avatar.jpg",
